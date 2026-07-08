@@ -19,7 +19,7 @@ const projects = [
   {
     title: 'Sentinel / AI Code Agent',
     description:
-      'AI-powered security/codebase scanner that analyzes repositories and explains vulnerabilities.',
+      'AI code intelligence platform that imports repositories, maps code structure, and helps users search and understand codebases.',
     image: sentinelPreview,
     tech: ['Spring Boot', 'React', 'PostgreSQL', 'JWT', 'OpenAI API'],
     github: 'https://github.com/Viora2006/Sentinel-Agent.git',
